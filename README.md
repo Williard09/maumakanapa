@@ -1,0 +1,2 @@
+# maumakanapa
+Hidup mahasiswa UI
